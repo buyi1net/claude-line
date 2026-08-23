@@ -1,0 +1,22 @@
+{
+  "name": "claude-line",
+  "description": "A lightweight multi-provider statusline for Claude Code",
+  "owner": {
+    "name": "buyi1net"
+  },
+  "plugins": [
+    {
+      "name": "claude-line",
+      "source": "./",
+      "description": "Model activity, token/context usage, provider balance and subscription quota",
+      "author": {
+        "name": "buyi1net"
+      },
+      "homepage": "https://github.com/buyi1net/claude-line",
+      "repository": "https://github.com/buyi1net/claude-line",
+      "license": "MIT",
+      "category": "monitoring",
+      "tags": ["statusline", "monitoring", "balance", "quota"]
+    }
+  ]
+}

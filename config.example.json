@@ -1,0 +1,29 @@
+{
+  "$comment": "复制到 ~/.claude/claude-line/config.json 后生效。不要把含真实凭据的文件提交或同步到公开仓库。",
+  "quotaTtlMs": 60000,
+  "balanceTtlMs": 60000,
+  "balanceKeepMs": 600000,
+  "providerQueries": [],
+  "providerCredentials": {},
+  "$examples": {
+    "sub2api": {
+      "id": "my-sub2api",
+      "displayName": "My Relay",
+      "matchHosts": ["api.my-relay.example"],
+      "protocol": "sub2api"
+    },
+    "newApi": {
+      "id": "my-new-api",
+      "displayName": "My New API",
+      "matchHosts": ["new-api.example"],
+      "protocol": "new-api",
+      "accessToken": "replace-me",
+      "userId": "replace-me",
+      "currency": "USD"
+    },
+    "providerCredentials": {
+      "volcengine": { "accessKeyId": "replace-me", "secretAccessKey": "replace-me" },
+      "zhipuTeam": { "organizationId": "replace-me", "projectId": "replace-me" }
+    }
+  }
+}

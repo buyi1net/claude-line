@@ -1,0 +1,16 @@
+{
+  "name": "claude-line",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight Claude Code statusline with provider balance and subscription quota",
+  "author": "buyi1net",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --import ./src/test/setup.ts --test \"src/test/*.test.ts\"",
+    "statusline": "node src/adapters/claude-code/index.ts"
+  }
+}

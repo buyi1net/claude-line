@@ -1,0 +1,13 @@
+{
+  "name": "claude-line",
+  "description": "Lightweight statusline for model activity, tokens, context, balance and subscription quota",
+  "version": "0.0.1",
+  "author": {
+    "name": "buyi1net"
+  },
+  "homepage": "https://github.com/buyi1net/claude-line",
+  "repository": "https://github.com/buyi1net/claude-line",
+  "license": "MIT",
+  "commands": ["./commands/setup.md"],
+  "keywords": ["statusline", "monitoring", "balance", "quota", "claude-code"]
+}

@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "product": "claude-line",
+  "host": "Claude Code",
+  "version": "0.0.1",
+  "sourceCommit": "26ce802281a172637f4fd3068a9bf54dfbf8e55e",
+  "trackedSourceDirty": false,
+  "generatedAt": "2026-08-23T18:09:03.7132861Z",
+  "includes": "Claude runtime source, shared provider-query code, automated tests, and public release materials",
+  "excludes": "Pi host code, reference projects, development docs, local configuration, credentials, and runtime caches",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "bytes": 648,
+      "sha256": "ae4b8be8cc43eddc9f73a4eb7aee00655cb6ab3bcaafb606eec54c2437e2b577"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "bytes": 470,
+      "sha256": "e22e0814a1be88e0efe2bbce6fea75864bbee5c97039b58edbf8ec21a083ff49"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 40,
+      "sha256": "13f149be871a7480d9a889db4d92a3c72ab67cd75836033809fde1c09b1ea43e"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 885,
+      "sha256": "78b179195489e1426d9bf2d74c72b53171446694098bb79e912c9d6bc73ef4e5"
+    },
+    {
+      "path": "assets/claude-line.png",
+      "bytes": 1097081,
+      "sha256": "6500045e2652ec9e8dc845fc7c1da7da22db42099b7c2b913266ee0b1def30f8"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1144,
+      "sha256": "fe17f4688b3733b7f8b97be8c523d9691001fd82995ed03f29004e1a1494293a"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 75,
+      "sha256": "9803bd74360c43f76e0e39526ed8cda9c5dbb554b5887f8b4ea996357b96d053"
+    },
+    {
+      "path": "commands/remove.md",
+      "bytes": 809,
+      "sha256": "34b810ec75790f7bd1b53e854dbb10544a44310f44ad0ad8272ff41d9eb64af8"
+    },
+    {
+      "path": "commands/setup.md",
+      "bytes": 963,
+      "sha256": "21458101d5cec24f62865dc31775705ba317c3befe53caf32fb2eaedd43d9936"
+    },
+    {
+      "path": "config.example.json",
+      "bytes": 925,
+      "sha256": "3ded7f319d5d85decc40865eb54894f625698fa410bdae47f628152fb6df7e21"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "sha256": "748fc3e1d3bc0da63ffaa74cecc4613ce4be5fad0d1dc0b4afc3a1713db73f64"
+    },
+    {
+      "path": "package.json",
+      "bytes": 446,
+      "sha256": "ef8bf501b71f6206779a68a3151a89fa41c126858cc66c2d03f713b893c29f92"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8644,
+      "sha256": "32125eccca72975ee268763f0427bb44c005a12bffe44ecbccc44157849dd2c7"
+    },
+    {
+      "path": "src/adapters/claude-code/gitinfo.ts",
+      "bytes": 2891,
+      "sha256": "eb8ffd998f1ada99dbd18fdcd625971d5fa258e0e64c03c80e1aae1744ed3301"
+    },
+    {
+      "path": "src/adapters/claude-code/index.ts",
+      "bytes": 6631,
+      "sha256": "e4cd236997098c850f0f484a6b9ad49576b29c305e607357b178584aba365653"
+    },
+    {
+      "path": "src/adapters/claude-code/provider.ts",
+      "bytes": 3606,
+      "sha256": "b72af148d4cfb05045bbe564ce0e959c9f456eb8152e8b2008d7116db95e5507"
+    },
+    {
+      "path": "src/adapters/claude-code/refresh.ts",
+      "bytes": 3862,
+      "sha256": "d8eee7c3cc8cb92e5badda039fb5502b696bb718e76c25cc162f2b2f6a510467"
+    },
+    {
+      "path": "src/adapters/claude-code/setup.ts",
+      "bytes": 5642,
+      "sha256": "a6eda599f08bb3615ad5632904b7426a0988c0804e8d69bf4c28f0a7482d63fe"
+    },
+    {
+      "path": "src/adapters/claude-code/stdin.ts",
+      "bytes": 1541,
+      "sha256": "bca74f815be618343f662d44f337f3689af520f1f7f55f058d8ba7a67bf2514c"
+    },
+    {
+      "path": "src/adapters/claude-code/transcript.ts",
+      "bytes": 9441,
+      "sha256": "aad2d0dca9e2e78c69cc6c6f5b522a3d2032dd287febf3fd75ea98e6f40d857d"
+    },
+    {
+      "path": "src/core/format.ts",
+      "bytes": 2705,
+      "sha256": "756a4ec9c70a659000183dd09bc6458b30a827c225d2a75d90d128b3e94e4762"
+    },
+    {
+      "path": "src/core/pipeline.ts",
+      "bytes": 5717,
+      "sha256": "906e81dfba64bd231494bc5dad7a75fb0817caeff32114f795049e7cdb0391c2"
+    },
+    {
+      "path": "src/core/theme.ts",
+      "bytes": 2201,
+      "sha256": "2361118ca30a56309d27a529a4c152c26e6a59d96f6ad11d5acc7a27e7741e05"
+    },
+    {
+      "path": "src/shared/cache.ts",
+      "bytes": 1139,
+      "sha256": "daab5b42aa77f030959662e9b666e091f12a6670babfc97f7cd9d06d0b6097c7"
+    },
+    {
+      "path": "src/shared/config.ts",
+      "bytes": 2296,
+      "sha256": "61918acb10b646f5b111d7cafa4096900a5585d2b151a3ebca39c8bea5f4f222"
+    },
+    {
+      "path": "src/shared/grok-subscription.ts",
+      "bytes": 6039,
+      "sha256": "d4971e4b210c66dfa8ca7fb312acab6bd56645cc8ba728a8af63a92d0e6929a7"
+    },
+    {
+      "path": "src/shared/money.ts",
+      "bytes": 730,
+      "sha256": "4396c954b5f9820ff69571a8ece330be0da9c4717c1d886d25124c05c10cb384"
+    },
+    {
+      "path": "src/shared/official-subscription.ts",
+      "bytes": 8831,
+      "sha256": "be9e3d238bc51fa8bd3d1a2c0b9be5373e8bec20eb396fc6263aa641423c5ca5"
+    },
+    {
+      "path": "src/shared/provider-catalog.ts",
+      "bytes": 15067,
+      "sha256": "de5e0c2a4ffcac0688f266d1f04920a6fe30dab22176b93398c1f0249593ee3e"
+    },
+    {
+      "path": "src/shared/provider-display.ts",
+      "bytes": 867,
+      "sha256": "6110bba8fad26fed5f2bbc99f44d181af236ef760cf7783e54c0035640e50d79"
+    },
+    {
+      "path": "src/shared/provider-usage.ts",
+      "bytes": 16852,
+      "sha256": "e6bbb10dbd44e6842a616d7701ada25abebd1d1dc44149d57076477504d09d3e"
+    },
+    {
+      "path": "src/shared/source.ts",
+      "bytes": 4074,
+      "sha256": "77bc3239a62e2d0bf41a94cc537945ae7f208b8db8be5315f4ebe7aeb61caa47"
+    },
+    {
+      "path": "src/shared/types.ts",
+      "bytes": 2262,
+      "sha256": "0926ad2c94f02323a4b4b23d8cebf50b549bd9d31716aca1eff2fe0a4995e7f9"
+    },
+    {
+      "path": "src/shared/volcengine.ts",
+      "bytes": 6958,
+      "sha256": "ee71cadf96e24473a3459411623354c220286ced0086a07d3adb80c5b376f6c8"
+    },
+    {
+      "path": "src/shared/zhipu.ts",
+      "bytes": 5914,
+      "sha256": "8d5c97bb892a317d7e045f60383b3d8f842d0ace24fb5e6325a39c42346f11a2"
+    },
+    {
+      "path": "src/test/format.test.ts",
+      "bytes": 2215,
+      "sha256": "e4900fc2a170f393ca5ad1bb9df5bf8d0fe38d1280b3d3ef2af9422db03f8723"
+    },
+    {
+      "path": "src/test/gitinfo.test.ts",
+      "bytes": 909,
+      "sha256": "10320aa1b0ff3f96721e98b465b8c48318b639a409306ab75bef2f51b96b7a3e"
+    },
+    {
+      "path": "src/test/grok-subscription.test.ts",
+      "bytes": 2003,
+      "sha256": "34dd24c5582bf1a4218df898da66167e3d0b074473e94d20aba5596cee65bddd"
+    },
+    {
+      "path": "src/test/money.test.ts",
+      "bytes": 1149,
+      "sha256": "b728eeacbff762b58e5154c38b4e88a83d098c67b1d051e91452e9d4e314c964"
+    },
+    {
+      "path": "src/test/official-subscription.test.ts",
+      "bytes": 5815,
+      "sha256": "d4fce3f0d9d21d674b5ee0a1c9bbfab8971e4af94a7ff05dda05ea4587a211d0"
+    },
+    {
+      "path": "src/test/pipeline.test.ts",
+      "bytes": 5469,
+      "sha256": "e93ea91371f83cd59d6e4882418154a640f629c777df6e7c8d58d40bc1fb2f8f"
+    },
+    {
+      "path": "src/test/provider-catalog.test.ts",
+      "bytes": 3258,
+      "sha256": "d695e72d01cb0e2c7fbf211d963646b35854bf9d74012939e9c5d8812df55f43"
+    },
+    {
+      "path": "src/test/provider-display.test.ts",
+      "bytes": 823,
+      "sha256": "17983acc485dc851006afa061610b739839b2c86bcc7ef89a114851651d44cab"
+    },
+    {
+      "path": "src/test/provider-usage.test.ts",
+      "bytes": 7708,
+      "sha256": "f3c36e657f8820a64a8754956fc0bb6308469a25801d616c9ce4444364a1ed05"
+    },
+    {
+      "path": "src/test/provider.test.ts",
+      "bytes": 2742,
+      "sha256": "dea62b51a11498a8a47fdb4d36d658963a75c68eb231ce700600c785f98a20a8"
+    },
+    {
+      "path": "src/test/setup-command.test.ts",
+      "bytes": 5703,
+      "sha256": "29d84d7bc3d6e658a42e4e017a5325fb958619ae62a297c4c3d98a0458c0cf6c"
+    },
+    {
+      "path": "src/test/setup.ts",
+      "bytes": 188,
+      "sha256": "592c5d4f097c045a7f53a1d69ffe5ac7229992dc3abb6a21d4a6ead6b6282f77"
+    },
+    {
+      "path": "src/test/source.test.ts",
+      "bytes": 4540,
+      "sha256": "339e1be36da746e508bf97ba728f832884a0e839f1490f2324de386d96df25db"
+    },
+    {
+      "path": "src/test/switch.test.ts",
+      "bytes": 9033,
+      "sha256": "c68512021522d3a31bc2522a3d36b034aea884d6f35c19d1deaf46de1e9ba5d3"
+    },
+    {
+      "path": "src/test/theme.test.ts",
+      "bytes": 1122,
+      "sha256": "fcda2b73ebeff103a70bddb6f074a86eef2aeea9814565e93dd9c634f62e70c4"
+    },
+    {
+      "path": "src/test/transcript.test.ts",
+      "bytes": 8387,
+      "sha256": "898572a7582fe75564cd90889df9ca12feec6ae6b0fba9cc92ce59d3ebb4331f"
+    },
+    {
+      "path": "src/test/volcengine.test.ts",
+      "bytes": 2243,
+      "sha256": "c6588d2d4b766c01e8d650dc42becb65115987961f924d8a44fa81f913e01a62"
+    },
+    {
+      "path": "src/test/zhipu.test.ts",
+      "bytes": 4404,
+      "sha256": "b60701444e1f61e955bd318a765ee2700908f33bba213b7cab5fc11c3c68e06e"
+    }
+  ]
+}
