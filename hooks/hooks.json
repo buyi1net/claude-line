@@ -1,0 +1,22 @@
+{
+  "description": "Restore claude-line statusLine while the plugin is enabled",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/src/adapters/claude-code/session-start.ts",
+              "--plugin-root",
+              "${CLAUDE_PLUGIN_ROOT}"
+            ],
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

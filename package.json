@@ -1,6 +1,6 @@
 {
   "name": "claude-line",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "private": true,
   "type": "module",
   "description": "Lightweight Claude Code statusline with provider balance and subscription quota",

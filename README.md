@@ -42,7 +42,9 @@ claude plugin uninstall claude-line@claude-line
 claude plugin marketplace remove claude-line
 ```
 
-安装后，在 Claude Code 中执行 `/claude-line:setup`，然后重启 Claude Code 或开启新会话。该命令调用插件内置的跨平台 Node 配置入口，只更新当前 Claude 配置根中 `settings.json` 的 `statusLine` 字段，写入前会备份，保留其它配置，尤其不会改动供应商切换工具维护的 `env`。它尊重 `CLAUDE_CONFIG_DIR`，可以在隔离环境中验证。如果第三方供应商切换工具覆盖了 `statusLine`，重新执行该命令即可恢复。
+安装后，在 Claude Code 中执行 `/claude-line:setup`，然后重启 Claude Code 或开启新会话。该命令调用插件内置的跨平台 Node 配置入口，只更新当前 Claude 配置根中 `settings.json` 的 `statusLine` 字段，写入前会备份，保留其它配置，尤其不会改动供应商切换工具维护的 `env`。它尊重 `CLAUDE_CONFIG_DIR`，可以在隔离环境中验证。
+
+从 `0.0.2` 起，插件启用时会在 `SessionStart` 静默自检：`statusLine` 缺失或仍指向旧版 `claude-line` 缓存时自动修复，已经正确时不写文件，用户或其它工具的状态栏也不会被覆盖。如果第三方供应商切换工具连 `enabledPlugins` 一起删除，Claude Code 不会加载本插件，自检也没有运行机会；这种情况必须让切换工具保留 `claude-line@claude-line` 的启用项，再开启新会话触发自检。
 
 卸载前必须先在 Claude Code 中执行 `/claude-line:remove`。该命令只删除由 `claude-line` 写入的 `statusLine`，先备份并保留其它配置；当前状态栏属于其它工具时不会修改。随后再执行代码块中的两条卸载命令，避免配置继续指向已卸载插件的缓存目录。
 

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "product": "claude-line",
   "host": "Claude Code",
-  "version": "0.0.1",
-  "sourceCommit": "26ce802281a172637f4fd3068a9bf54dfbf8e55e",
+  "version": "0.0.2",
+  "sourceCommit": "f6705782faaec500a5fb725c4fbddfc165ba9718",
   "trackedSourceDirty": false,
-  "generatedAt": "2026-08-23T18:09:03.7132861Z",
+  "generatedAt": "2026-08-23T18:43:42.4095709Z",
   "includes": "Claude runtime source, shared provider-query code, automated tests, and public release materials",
   "excludes": "Pi host code, reference projects, development docs, local configuration, credentials, and runtime caches",
   "files": [
@@ -17,7 +17,7 @@
     {
       "path": ".claude-plugin/plugin.json",
       "bytes": 470,
-      "sha256": "e22e0814a1be88e0efe2bbce6fea75864bbee5c97039b58edbf8ec21a083ff49"
+      "sha256": "b8639f6fc8fa25f3f7b1ab08d32cdac9c102637275f0edeb878536f759bdced8"
     },
     {
       "path": ".gitignore",
@@ -26,8 +26,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 885,
-      "sha256": "78b179195489e1426d9bf2d74c72b53171446694098bb79e912c9d6bc73ef4e5"
+      "bytes": 977,
+      "sha256": "2b6f79aae90c99cf7f59e9b1c8ab8dc2d580af151bec061256664c128ff98e65"
     },
     {
       "path": "assets/claude-line.png",
@@ -36,8 +36,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 1144,
-      "sha256": "fe17f4688b3733b7f8b97be8c523d9691001fd82995ed03f29004e1a1494293a"
+      "bytes": 1605,
+      "sha256": "59417f6aad75a0f6a926d6bd1d00e4bedf5d02eeb76d55500273c41c484fc8f6"
     },
     {
       "path": "CLAUDE.md",
@@ -51,13 +51,18 @@
     },
     {
       "path": "commands/setup.md",
-      "bytes": 963,
-      "sha256": "21458101d5cec24f62865dc31775705ba317c3befe53caf32fb2eaedd43d9936"
+      "bytes": 1231,
+      "sha256": "40270e31cfa5b740660611b89574666a7ffa15d6b84f95853fce9c48d0282e86"
     },
     {
       "path": "config.example.json",
       "bytes": 925,
       "sha256": "3ded7f319d5d85decc40865eb54894f625698fa410bdae47f628152fb6df7e21"
+    },
+    {
+      "path": "hooks/hooks.json",
+      "bytes": 544,
+      "sha256": "ae6b68b43f0b4393163909157479ae7da3d4b646f3bd98405f55214030bb1511"
     },
     {
       "path": "LICENSE",
@@ -67,12 +72,12 @@
     {
       "path": "package.json",
       "bytes": 446,
-      "sha256": "ef8bf501b71f6206779a68a3151a89fa41c126858cc66c2d03f713b893c29f92"
+      "sha256": "71533c6bc04ac00e47ae450ce43aba982c05d214d6249a0aa9f0bc947999c48f"
     },
     {
       "path": "README.md",
-      "bytes": 8644,
-      "sha256": "32125eccca72975ee268763f0427bb44c005a12bffe44ecbccc44157849dd2c7"
+      "bytes": 9033,
+      "sha256": "167fbfcc910b9cc8de7b99f5afb2296f633912591964f65488563820073e6ef9"
     },
     {
       "path": "src/adapters/claude-code/gitinfo.ts",
@@ -95,9 +100,14 @@
       "sha256": "d8eee7c3cc8cb92e5badda039fb5502b696bb718e76c25cc162f2b2f6a510467"
     },
     {
+      "path": "src/adapters/claude-code/session-start.ts",
+      "bytes": 696,
+      "sha256": "bed2ec58d00d4fa793d9416be58e6135995fed30f61a10d6261b30924229411f"
+    },
+    {
       "path": "src/adapters/claude-code/setup.ts",
-      "bytes": 5642,
-      "sha256": "a6eda599f08bb3615ad5632904b7426a0988c0804e8d69bf4c28f0a7482d63fe"
+      "bytes": 6608,
+      "sha256": "7ce0e43f213794c004f7dd40a7aa9bad60ef94b117b9644e87d4307b6841b404"
     },
     {
       "path": "src/adapters/claude-code/stdin.ts",
@@ -236,8 +246,8 @@
     },
     {
       "path": "src/test/setup-command.test.ts",
-      "bytes": 5703,
-      "sha256": "29d84d7bc3d6e658a42e4e017a5325fb958619ae62a297c4c3d98a0458c0cf6c"
+      "bytes": 10225,
+      "sha256": "80d87984c18014b10d278ab1e435faf85801f13de1beead4b98531f040ee6af3"
     },
     {
       "path": "src/test/setup.ts",

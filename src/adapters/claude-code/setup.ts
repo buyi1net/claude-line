@@ -102,6 +102,27 @@ export function configureClaudeStatusLine(options: SetupOptions): SetupResult {
   return { settingsPath, backupPath, command, updated: true };
 }
 
+/**
+ * SessionStart 自检：只补回缺失或仍指向旧版 claude-line 的 statusLine。
+ * 其它工具或用户自己的 statusLine 必须原样保留。
+ */
+export function ensureClaudeStatusLine(options: SetupOptions): SetupResult {
+  const { settingsPath, command } = setupContext(options);
+  const statusLine = { type: 'command', command, refreshInterval: 1 };
+  const settings = readSettings(settingsPath);
+
+  if (JSON.stringify(settings.statusLine) === JSON.stringify(statusLine)) {
+    return { settingsPath, backupPath: null, command, updated: false };
+  }
+  if (Object.hasOwn(settings, 'statusLine') && !isClaudeLineStatusLine(settings.statusLine, command)) {
+    return { settingsPath, backupPath: null, command, updated: false };
+  }
+
+  const next = { ...settings, statusLine };
+  const backupPath = writeSettings(settingsPath, next, options.now ?? Date.now());
+  return { settingsPath, backupPath, command, updated: true };
+}
+
 export function removeClaudeStatusLine(options: SetupOptions): SetupResult {
   const { settingsPath, command } = setupContext(options);
   const settings = readSettings(settingsPath);
